@@ -4,7 +4,7 @@ This repository holds the **project catalog** of **Core Dumped**, the ETSISI (UP
 
 > ⚠️ **This repository contains no code.** Each *issue* is a **project card**. The code lives in each project's own repository: in the [CoreDumped-ETSISI](https://github.com/CoreDumped-ETSISI) organization or, if it can't be public, in the association's GitLab.
 
-The rules behind the catalog are in the **[Project Regulations](REGULATIONS_URL)**. For the short, practical version, read the **[Project Guide](GUIDE_URL)**.
+The rules behind the catalog are in the **[Project Regulations](https://docs.google.com/document/d/1tGqBShTryLW3W3gCJZ0k4UWgke5xTTjlBhYmN0QtO68/edit?usp=sharing)**. For the short, practical version, read the **[Project Guide](GUIDE_URL)**.
 
 ---
 
